@@ -1,0 +1,7 @@
+# Core requirements for using this application
+-c constraints.txt
+
+Django>=3.2,<5     # Accept whatever edx-platform already pins
+
+
+openedx-atlas

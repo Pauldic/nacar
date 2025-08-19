@@ -1,0 +1,17 @@
+name: nacar
+version: 0.1.0
+# 1) Install your plugin package in the Open edX images
+# Use a git URL (public or private with appropriate access)
+pip:
+  - git+https://github.com/Pauldic/nacar.git@master#egg=nacar
+
+# 2) Add nacar to INSTALLED_APPS in both LMS and Studio (CMS)
+patches:
+  openedx-lms-common-settings: |
+    OPENEDX_EXTRA_APPS += ["nacar"]
+  openedx-cms-common-settings: |
+    OPENEDX_EXTRA_APPS += ["nacar"]
+
+  # Optional: enable org-scoped course creators (Studio only)
+  openedx-cms-common-settings: |
+    FEATURES["ENABLE_CREATOR_GROUP"] = True
