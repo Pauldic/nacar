@@ -65,7 +65,7 @@ For anything non-trivial, the best path is to open an issue in this
 repository with as many details about the issue you are facing as you
 can provide.
 
-https://github.com/NACAR/nacar/issues
+https://github.com/Pauldic/nacar/issues
 
 For more information about these options, see the `Getting Help <https://openedx.org/getting-help>`__ page.
 
@@ -118,12 +118,12 @@ Please do not report security issues in public. Please email security@openedx.or
     :target: https://pypi.python.org/pypi/nacar/
     :alt: PyPI
 
-.. |ci-badge| image:: https://github.com/NACAR/nacar/actions/workflows/ci.yml/badge.svg?branch=main
-    :target: https://github.com/NACAR/nacar/actions/workflows/ci.yml
+.. |ci-badge| image:: https://github.com/Pauldic/nacar/actions/workflows/ci.yml/badge.svg?branch=main
+    :target: https://github.com/Pauldic/nacar/actions/workflows/ci.yml
     :alt: CI
 
-.. |codecov-badge| image:: https://codecov.io/github/NACAR/nacar/coverage.svg?branch=main
-    :target: https://codecov.io/github/NACAR/nacar?branch=main
+.. |codecov-badge| image:: https://codecov.io/github/Pauldic/nacar/coverage.svg?branch=main
+    :target: https://codecov.io/github/Pauldic/nacar?branch=main
     :alt: Codecov
 
 .. |doc-badge| image:: https://readthedocs.org/projects/nacar/badge/?version=latest
@@ -134,8 +134,8 @@ Please do not report security issues in public. Please email security@openedx.or
     :target: https://pypi.python.org/pypi/nacar/
     :alt: Supported Python versions
 
-.. |license-badge| image:: https://img.shields.io/github/license/NACAR/nacar.svg
-    :target: https://github.com/NACAR/nacar/blob/main/LICENSE.txt
+.. |license-badge| image:: https://img.shields.io/github/license/Pauldic/nacar.svg
+    :target: https://github.com/Pauldic/nacar/blob/main/LICENSE.txt
     :alt: License
 
 .. TODO: Choose one of the statuses below and remove the other status-badge lines.
